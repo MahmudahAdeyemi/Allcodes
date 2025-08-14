@@ -1,0 +1,27 @@
+﻿@using Quran.ResponseModel;
+@model MissedPlanResponseModel;
+
+<h2 class="mb-4">Missed Reading Plan Days</h2>
+
+@if (!Model.Data.Any())
+{
+    <p class="text-success">🎉 You haven’t missed any plans. Keep it up!</p>
+}
+else
+{
+    <ul class="list-group">
+        @foreach (var day in Model.Data)
+        {
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                    <strong>@day.Date.ToString("dddd, MMM dd")</strong><br />
+                    Plan: @day.Title 
+                </div>
+                <a class="btn btn-sm btn-primary" asp-action="Missed" asp-route-id="@day.ReadingPlanId" asp-route-planId="@day.Id">Read Now</a>
+            </li>
+        }
+    </ul>
+}
+<a class="btn btn-outline-secondary mt-4" asp-action="MyPlans">
+    ← Back to Your Plans
+</a>

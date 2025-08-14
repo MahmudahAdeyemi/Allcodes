@@ -1,0 +1,38 @@
+﻿@using Microsoft.AspNetCore.Identity;
+@using Quran.Models.Entities
+@inject SignInManager<MyUser> signInManager;
+
+<ul class="navbar-nav ms-auto">
+    @if(User.Identity.IsAuthenticated)
+    {
+        string name = User.Identity.Name;
+        <h4>Hi, @name</h4>
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-dark" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="bi bi-three-dots-vertical"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" asp-controller="User" asp-action="Logout">Logout</a></li>
+                <li><a class="dropdown-item" asp-controller="Bookmark" asp-action="ViewAllBookmarkedVerses">Bookmarks</a></li>
+                <li><a class="dropdown-item" asp-controller="ReadingPlan" asp-action="MyPlans">MyPlans</a></li>
+                <li><a class="dropdown-item" asp-controller="Search" asp-action="SearchHistory">History</a></li>
+            </ul>
+        </li>
+    }
+    @if (User.IsInRole("Admin"))
+    {
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="Admin" asp-action="Dashboard">Admin Dashboard</a>
+        </li>
+    }
+    @if(!User.Identity.IsAuthenticated)
+    {
+        <li class="nav-item">
+            <a class="nav-link text-dark" asp-controller="User" asp-action="LoginUser">Login</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link text-dark" asp-controller="User" asp-action="RegisterUser">Register</a>
+        </li>
+        
+    }
+</ul>

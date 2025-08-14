@@ -1,0 +1,28 @@
+﻿@using Quran.ResponseModel;
+@model InstructorResponseModel;
+@{
+    ViewData["Title"] = "Choose Instructor";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <h2 class="text-primary text-center mb-4">👨‍🏫 Select an Instructor</h2>
+
+    <div class="row">
+        @foreach (var instructor in Model.Data)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">@instructor.FullName</h5>
+                        <p class="card-text">@instructor.Bio</p>
+                        <a class="btn btn-outline-primary w-100" href="@Url.Action("PickDate", "Class", new { instructorId = instructor.Id })">
+                            Book a Class
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+

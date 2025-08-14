@@ -1,0 +1,37 @@
+﻿@using Quran.ResponseModel;
+@model GetInstructorResponseModel;
+
+<h2>My Live Classes</h2>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Student</th>
+            <th>Scheduled At</th>
+            <th>Duration</th>
+            <th>Link</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var c in Model.Classes)
+        {
+            <tr>
+                <td>@c.User.UserName</td>
+                <td>@c.ScheduledAt.ToString("f")</td>
+                <td>@c.DurationInMinutes minutes</td>
+                <td>
+                    @if (!(c.ScheduledAt.AddMinutes(30)< DateTime.Now))
+                    {
+                        <a href="@c.MeetingLink" target="_blank">Join</a>
+
+                    }
+                    else
+                    {
+                        <span class="text-muted">Expired</span>
+                    }
+                        </td>
+                <td>@((c.ScheduledAt.AddMinutes(30) < DateTime.Now) ? "Completed" : "Upcoming")</td>
+            </tr>
+        }
+    </tbody>
+</table>

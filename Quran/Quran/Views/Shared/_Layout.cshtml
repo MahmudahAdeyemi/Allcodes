@@ -1,0 +1,139 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Quran App</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        body {
+            display: flex;
+        }
+
+        .sidebar {
+            width: 250px;
+            min-height: 100vh;
+            background-color: #f8f9fa;
+            padding-top: 20px;
+            border-right: 1px solid #ddd;
+        }
+
+            .sidebar a {
+                display: block;
+                padding: 10px 20px;
+                color: #333;
+                text-decoration: none;
+            }
+
+                .sidebar a:hover {
+                    background-color: #e2e6ea;
+                }
+
+        .main-content {
+            flex-grow: 1;
+            padding: 20px;
+        }
+
+        .user-info {
+            padding: 0 20px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="user-info">
+            @if (User.Identity.IsAuthenticated)
+            {
+                <h5>Hi, @User.Identity.Name</h5>
+            }
+        </div>
+
+        <ul class="nav flex-column">
+            <li class="nav-item">
+                <a class="nav-link" href="/"><i class="bi bi-house"></i> Home</a>
+            </li>
+
+            @if (User.Identity.IsAuthenticated)
+            {
+                @if (User.IsInRole("User"))
+                {
+                    @if (ViewBag.IsSubscribed == true)
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link text-success" href="/Subscription/Start">
+                                <i class="bi bi-credit-card"></i> Subscribe
+                            </a>
+                        </li>
+                    }
+                    else if (ViewBag.CanUpgrade == true)
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link text-warning" href="/Subscription/Upgrade">
+                                <i class="bi bi-arrow-up-circle"></i> Upgrade
+                            </a>
+                        </li>
+                    }
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Class/PickInstructor">📚 Book a Class</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Class/MyClasses">🎓 My Classes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Chat/Index">💬 Your AI Chat</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/ReadingPlan/MyPlans">🗓️ My Plans</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Bookmark/ViewAllBookmarkedVerses">🔖 Bookmarks</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Search/SearchHistory">🔍 Search History</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/ReadingPlan/Dashboard">📋 Dashboard</a>
+                    </li>
+                }
+
+                @if (User.IsInRole("Instructor"))
+                {
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Instructor/Dashboard">📋 Instructor Dashboard</a>
+                    </li>
+                }
+
+                @if (User.IsInRole("Admin"))
+                {
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Admin/Dashboard">🛠️ Admin Dashboard</a>
+                    </li>
+                }
+
+                <li class="nav-item">
+                    <a class="nav-link text-danger" href="/User/Logout">🚪 Logout</a>
+                </li>
+            }
+            else
+            {
+                <li class="nav-item">
+                    <a class="nav-link" href="/User/LoginUser"><i class="bi bi-box-arrow-in-right"></i> Login</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/User/RegisterUser"><i class="bi bi-person-plus"></i> Register</a>
+                </li>
+            }
+        </ul>
+    </div>
+
+    <div class="main-content">
+        @RenderBody()
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

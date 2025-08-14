@@ -1,0 +1,63 @@
+﻿@using Quran.ResponseModel;
+@model ClassResponseModel;
+@{
+    ViewData["Title"] = "My Booked Classes";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <h2 class="text-primary mb-4 text-center">📚 My Booked Classes</h2>
+
+    @if (!Model.Data.Any())
+    {
+        <div class="alert alert-info text-center">
+            You haven't booked any classes yet.
+        </div>
+    }
+    else
+    {
+        <table class="table table-striped shadow-sm">
+            <thead class="table-primary">
+                <tr>
+                    <th>Instructor</th>
+                    <th>Scheduled At</th>
+                    <th>Duration</th>
+                    <th>Status</th>
+                    <th>Join Link</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var c in Model.Data)
+                {
+                    <tr>
+                        <td>@c.InstructorName</td>
+                        <td>@c.ScheduledAt.ToString("f")</td>
+                        <td>30 minutes</td>
+                        <td>
+                            @if (!(c.ScheduledAt.AddMinutes(30)< DateTime.Now))
+                            {
+                                <span class="badge bg-secondary">Upcoming</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-success">Done</span>
+                            }
+                        </td>
+                        <td>
+                            @if (!(c.ScheduledAt.AddMinutes(30)< DateTime.Now))
+                            {
+                               <a class="btn btn-sm btn-primary" asp-action="Join" asp-controller="Class" asp-route-id="@c.Id">Join</a>
+
+                            }
+                            else
+                            {
+                                <span class="text-muted">Expired</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</div>
+<a href="@Url.Action("PickInstructor", "Class")" class="btn btn-outline-primary">➕ Book a Class</a>

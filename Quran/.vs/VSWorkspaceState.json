@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Quran",
+    "\\Quran\\Implementation",
+    "\\Quran\\Implementation\\Repository",
+    "\\Quran\\Implementation\\Services",
+    "\\Quran\\wwwroot",
+    "\\Quran\\wwwroot\\css",
+    "\\wwwroot",
+    "\\wwwroot\\css"
+  ],
+  "SelectedNode": "\\Quran\\wwwroot\\css\\user.css",
+  "PreviewInSolutionExplorer": false
+}

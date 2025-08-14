@@ -1,0 +1,41 @@
+﻿@using Quran.ResponseModel;
+@model UserResponseModel;
+@{
+    ViewData["Title"] = "All Users";
+}
+@if (!Model.Data.Any())
+{
+    <div class="alert alert-info">No class was found.</div>
+}
+else
+{
+    <h2>All Users</h2>
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>S/N</th>
+                <th>Email</th>
+                <th>Username</th>
+            </tr>
+        </thead>
+        <tbody>
+            @{
+                int serialNumber = 1;
+            }
+            @foreach (var user in Model.Data)
+            {
+                <tr>
+                    <td>@serialNumber</td>
+                    <td>@user.Email</td>
+                    <td>@user.Name</td>
+                </tr>
+                serialNumber++;
+            }
+        </tbody>
+    </table>
+
+}
+<a asp-controller="Admin" asp-action="Dashboard" class="btn btn-secondary mb-3">
+    ← Back to Dashboard
+</a>

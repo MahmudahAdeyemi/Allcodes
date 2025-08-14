@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\bin",
+    "\\Controllers",
+    "\\Domain",
+    "\\Domain\\Entities",
+    "\\Domain\\Enum",
+    "\\Models",
+    "\\Views"
+  ],
+  "SelectedNode": "\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}

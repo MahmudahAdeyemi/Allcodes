@@ -1,0 +1,218 @@
+﻿@using Vegs.Models.RequestModel
+@model SignInRequestModel
+
+@{
+    Layout = null;
+}
+
+<html lang="en">
+<head>
+    <title>Login</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .wrapper {
+            position: relative;
+            width: 400px;
+            height: 640px; /* Remove fixed height */
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, .5);
+            border-radius: 20px;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 0 3px rgba(0, 0, 0, .5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+            .wrapper .form-box {
+                width: 100%; /* Take full width of wrapper */
+                padding: 40px;
+            }
+
+            .wrapper .icon-close {
+                position: absolute;
+                top: 10px;
+                right: 10px;
+                width: 40px;
+                height: 40px;
+                background: #162938;
+                font-size: 1.5em;
+                color: #fff;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-bottom-left-radius: 20px;
+                cursor: pointer;
+                z-index: 1;
+            }
+
+        .form-box h2 {
+            font-size: 2.5rem; /* Adjusted for better readability */
+            color: #162938;
+            text-align: center;
+        }
+
+        .input-box {
+            position: relative;
+            width: 100%;
+            height: auto; /* Let input adjust to its content */
+            margin: 30px 0;
+        }
+
+            .input-box label {
+                position: absolute;
+                top: 50%;
+                left: 5px;
+                transform: translateY(-50%); /* Ensure label is centered vertically */
+                font-size: 0.9em;
+                color: #162938;
+                font-weight: 400;
+                pointer-events: none;
+                transition: 0.5s;
+            }
+
+            .input-box input {
+                width: 100%; /* Make input fill the entire width */
+                padding: 0 10px; /* Add some space for text */
+                height: 40px; /* Set fixed height */
+                background: transparent;
+                border: none;
+                outline: none;
+                font-size: 1em;
+                color: #162938;
+                font-weight: 400;
+                border-bottom: 2px solid #162938; /* Bottom border for input */
+            }
+
+
+                .input-box input:focus ~ label,
+                .input-box input:valid ~ label {
+                    top: -5px; /* Move label up when input is focused or has a value */
+                }
+
+        .remember-forget {
+            font-size: 0.9em;
+            color: #162938;
+            font-weight: 500;
+            margin: -15px 0 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+            .remember-forget label input {
+                accent-color: #162938;
+                margin-right: 3px;
+            }
+
+            .remember-forget a {
+                color: #162938;
+                text-decoration: none;
+            }
+
+                .remember-forget a:hover {
+                    text-decoration: underline;
+                }
+
+        .btn {
+            width: 100%;
+            height: 45px;
+            background: #162938;
+            border: none;
+            outline: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1em;
+            color: #fff;
+            font-weight: 500;
+        }
+
+
+
+        .login-register {
+            font-size: .9em;
+            color: #162938;
+            text-align: center;
+            font-weight: 500;
+            margin: 25px 0 10px;
+        }
+
+            .login-register p a {
+                color: #162938;
+                text-decoration: none;
+                font-weight: 600;
+            }
+
+                .login-register p a:hover {
+                    text-decoration: underline;
+                }
+
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+
+        <div class="form-box register">
+            <h2>SignIn</h2>
+            <form asp-action="SignIn" asp-controller="Home" method="post" class="Slot">
+                <div class="input-box">
+                    <span class="icon">
+                        <input asp-for="FirstName" type="text" required />
+                        <label asp-for="FirstName">FirstName</label>
+                    </span>
+                </div>
+                <div class="input-box">
+                    <span class="icon">
+                        <input asp-for="LastName" type="text" required />
+                        <label asp-for="LastName">LastName</label>
+                    </span>
+                </div>
+                <div class="input-box">
+                    <span class="icon">
+                        <input asp-for="PhoneNumber" type="text" required />
+                        <label asp-for="PhoneNumber">Phone Number</label>
+                    </span>
+                </div>
+                <div class="input-box">
+                    <span class="icon">
+                        <input asp-for="Email" type="email" required />
+                        <label asp-for="Email">Email</label>
+                    </span>
+                </div>
+                <div class="input-box">
+                    <span class="icon">
+                        <input asp-for="Password" type="password" required />
+                        <label asp-for="Password">Password</label>
+                    </span>
+                </div>
+                <div class="input-box">
+                    <span class="icon">
+                        <input asp-for="ConfirmPassword" type="password" required />
+                        <label asp-for="ConfirmPassword">Confirm Password</label>
+                    </span>
+                </div>
+                <div class="remember-forget">
+                    <label>
+                        <input type="checkbox" />I agree to the terms & conditions
+                    </label>
+                </div>
+                <button type="submit" class="btn">Register</button>
+
+                <div class="login-register">
+                    <p>Already have an account? <a href="@Url.Action("Login", "Home")" class="register-link">Login</a></p>
+                </div>
+            </form>
+
+        </div>
+    </div>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>

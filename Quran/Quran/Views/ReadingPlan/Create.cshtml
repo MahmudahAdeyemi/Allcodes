@@ -1,0 +1,63 @@
+﻿
+@{
+    ViewData["Title"] = "Start a New Reading Plan";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger">
+        @ViewBag.Error
+    </div>
+}
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-lg border-0 rounded-4">
+                <div class="card-body p-5">
+                    <div class="text-center mb-4">
+                        <i class="bi bi-journal-bookmark-fill text-success" style="font-size: 3rem;"></i>
+                        <h3 class="fw-bold mt-2">Create Your Qur'an Reading Plan</h3>
+                        <p class="text-muted">Choose how you want to read the Qur'an and start your spiritual journey.</p>
+                    </div>
+
+                    <form method="post" asp-action="Create">
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">📌 Plan Title</label>
+                            <input type="text" name="title" class="form-control form-control-lg rounded-3 shadow-sm" placeholder="e.g., Ramadan Journey, 30-Day Challenge" required />
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">⏱ Duration</label>
+                            <select name="totalDays" class="form-select form-select-lg rounded-3 shadow-sm" required>
+                                <option value="">-- Select a duration --</option>
+                                <option value="30">30 Days</option>
+                                <option value="60">60 Days</option>
+                                <option value="90">90 Days</option>
+                                <option value="180">180 Days</option>
+                                <option value="365">1 Year</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">📅 Start Date</label>
+                            <input type="date" name="startDate" class="form-control form-control-lg rounded-3 shadow-sm" value="@DateTime.Today.ToString("yyyy-MM-dd")" min="@DateTime.Today.ToString("yyyy-MM-dd")" required />
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-success btn-lg rounded-pill shadow">
+                                <i class="bi bi-check-circle-fill me-2"></i> Start Plan
+                            </button>
+                        </div>
+                    </form>
+
+                    <hr class="my-4" />
+
+                    <div class="text-center small text-muted">
+                        May Allah ﷻ make it easy and reward your efforts abundantly. 🤲
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

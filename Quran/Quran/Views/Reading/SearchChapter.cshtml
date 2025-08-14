@@ -1,0 +1,89 @@
+﻿@using Quran.DTOs
+@model Dictionary<string, List<SearchDTO>>
+@{
+    ViewData["Title"] = "Search Results";
+    var query = ViewBag.Query as string;
+    int page = ViewBag.Page ?? 1;
+    bool hasNextPage = ViewBag.HasNextPage ?? false;
+    int chapterId = ViewBag.ChapterId ?? 1;
+    bool searchAll = ViewBag.SearchAll ?? false;
+}
+
+<div class="container mt-4">
+    <h3 class="text-center mb-4">🔍 Search Results for: "<span class="text-info">@query</span>"</h3>
+
+    <!-- The same search bar you already have -->
+    <form method="get" asp-action="SearchChapter" asp-controller="Reading" class="d-flex justify-content-center mb-4">
+        <input type="hidden" name="Id" value="@chapterId" />
+        <div class="input-group w-75 shadow-sm">
+            <span class="input-group-text bg-info text-white"><i class="bi bi-search"></i></span>
+            <input type="text" name="query" value="@query" class="form-control" placeholder="Search verses..." />
+            <select name="searchAll" class="form-select">
+                <option value="false" selected="@(!searchAll ? "selected" : null)">This Chapter</option>
+                <option value="true" selected="@(searchAll ? "selected" : null)">All Chapters</option>
+            </select>
+            <button type="submit" class="btn btn-info text-white">Search</button>
+        </div>
+    </form>
+
+    @if (Model.Any())
+    {
+        foreach (var chapter in Model)
+        {
+            <div class="card mb-4 shadow">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0">Chapter @chapter.Key</h5>
+                </div>
+                <ul class="list-group list-group-flush">
+                    @foreach (var verse in chapter.Value)
+                    {
+                        string[] parts = verse.VerseKey.Split(':');
+                        int no = int.Parse(parts[1]);
+                        <li class="list-group-item">
+                            <strong>Verse @no:</strong>
+                            <div>@verse.Text</div>
+                            <div class="text-muted"><em>@verse.Translation</em></div>
+                        </li>
+                    }
+                </ul>
+            </div>
+        }
+
+        <!-- Pagination -->
+        <div class="d-flex justify-content-between mt-4">
+            @if (page > 1)
+            {
+                <a class="btn btn-outline-secondary" asp-action="SearchChapter"
+                   asp-route-query="@query" asp-route-Id="@chapterId"
+                   asp-route-searchAll="@searchAll" asp-route-page="@(page - 1)">
+                    ⬅ Previous
+                </a>
+            }
+            else
+            {
+
+                <span></span>
+            }
+
+            @if (hasNextPage)
+            {
+                <a class="btn btn-outline-primary" asp-action="SearchChapter"
+                   asp-route-query="@query" asp-route-Id="@chapterId"
+                   asp-route-searchAll="@searchAll" asp-route-page="@(page + 1)">
+                    Next ➡
+                </a>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning text-center mt-5">
+            No results found for "<strong>@query</strong>".
+        </div>
+    }
+</div>
+<a class="btn btn-secondary"
+   asp-controller="Reading"
+   asp-action="Chapters">
+    ⬅ Back to Chapters
+</a>

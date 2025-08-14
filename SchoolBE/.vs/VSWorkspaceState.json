@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\SchoolBE",
+    "\\SchoolBE\\Core",
+    "\\SchoolBE\\Core\\Application",
+    "\\SchoolBE\\Core\\Application\\Services"
+  ],
+  "SelectedNode": "\\SchoolBE\\Core\\Application\\Services\\ClassService.cs",
+  "PreviewInSolutionExplorer": false
+}

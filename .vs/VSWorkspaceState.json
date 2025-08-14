@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\MySchool\\MySchool",
+    "\\StockManagement",
+    "\\StockManagement\\Implementations",
+    "\\StockManagement\\Implementations\\Services"
+  ],
+  "SelectedNode": "\\StockManagement\\Implementations\\Services\\PasswordUtil.cs",
+  "PreviewInSolutionExplorer": false
+}

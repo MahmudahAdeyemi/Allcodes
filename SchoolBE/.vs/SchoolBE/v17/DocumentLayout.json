@@ -1,0 +1,476 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\ClassService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Services\\ClassService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Migrations\\20240408115141_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Migrations\\20240408115141_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\SchoolBE\\SchoolBE\\Migrations\\20240408115005_initial2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\SchoolBE\\SchoolBE\\Migrations\\20240408113954_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\RoleDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Dtos\\RoleDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Controllers\\GuardianController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Controllers\\GuardianController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\GuardianService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Services\\GuardianService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Domain\\Entities\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Domain\\Entities\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\UserDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Dtos\\UserDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\GuardianDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Dtos\\GuardianDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\StudentDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Dtos\\StudentDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\TeacherDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Dtos\\TeacherDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Infrastructure\\Persistence\\Context\\StudContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Infrastructure\\Persistence\\Context\\StudContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\ClassDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Dtos\\ClassDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Interfaces\\Services\\IGuardianService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Interfaces\\Services\\IGuardianService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Interfaces\\Services\\IUserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Interfaces\\Services\\IUserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Interfaces\\Services\\IAuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Interfaces\\Services\\IAuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\UserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Services\\UserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\RoleService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Services\\RoleService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\StudentService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Services\\StudentService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\TeacherService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Services\\TeacherService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Interfaces\\Repositories\\IGuardianRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Application\\Interfaces\\Repositories\\IGuardianRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Domain\\Entities\\UserRole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Domain\\Entities\\UserRole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Domain\\Entities\\Auditables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolBE\\Core\\Domain\\Entities\\Auditables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GuardianService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\GuardianService.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Services\\GuardianService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\GuardianService.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Services\\GuardianService.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAAAwwGEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20240408115141_initial.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Migrations\\20240408115141_initial.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Migrations\\20240408115141_initial.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Migrations\\20240408115141_initial.cs",
+              "RelativeToolTip": "SchoolBE\\Migrations\\20240408115141_initial.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Domain\\Entities\\User.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAxwA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\UserDto.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Dtos\\UserDto.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\UserDto.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Dtos\\UserDto.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAA2wAwAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GuardianDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\GuardianDto.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Dtos\\GuardianDto.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\GuardianDto.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Dtos\\GuardianDto.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAwwBgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\StudentDto.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Dtos\\StudentDto.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\StudentDto.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Dtos\\StudentDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClassService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\ClassService.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Services\\ClassService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\ClassService.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Services\\ClassService.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAIwB4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GuardianController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Controllers\\GuardianController.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Controllers\\GuardianController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Controllers\\GuardianController.cs",
+              "RelativeToolTip": "SchoolBE\\Controllers\\GuardianController.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAzwCYAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RoleDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\RoleDto.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Dtos\\RoleDto.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\RoleDto.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Dtos\\RoleDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TeacherDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\TeacherDto.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Dtos\\TeacherDto.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\TeacherDto.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Dtos\\TeacherDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20240408113954_initial.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\SchoolBE\\SchoolBE\\Migrations\\20240408113954_initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\User\\Desktop\\SchoolBE\\SchoolBE\\Migrations\\20240408113954_initial.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\SchoolBE\\SchoolBE\\Migrations\\20240408113954_initial.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\User\\Desktop\\SchoolBE\\SchoolBE\\Migrations\\20240408113954_initial.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-08T11:39:54.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StudContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Infrastructure\\Persistence\\Context\\StudContext.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Infrastructure\\Persistence\\Context\\StudContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Infrastructure\\Persistence\\Context\\StudContext.cs",
+              "RelativeToolTip": "SchoolBE\\Infrastructure\\Persistence\\Context\\StudContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20240408115005_initial2.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\SchoolBE\\SchoolBE\\Migrations\\20240408115005_initial2.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\User\\Desktop\\SchoolBE\\SchoolBE\\Migrations\\20240408115005_initial2.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\SchoolBE\\SchoolBE\\Migrations\\20240408115005_initial2.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\User\\Desktop\\SchoolBE\\SchoolBE\\Migrations\\20240408115005_initial2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-08T11:50:05.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\appsettings.json",
+              "RelativeDocumentMoniker": "SchoolBE\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\appsettings.json",
+              "RelativeToolTip": "SchoolBE\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAABPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-07T10:59:56.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Program.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Program.cs",
+              "RelativeToolTip": "SchoolBE\\Program.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAACIAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ClassDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\ClassDto.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Dtos\\ClassDto.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Dtos\\ClassDto.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Dtos\\ClassDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IGuardianService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Interfaces\\Services\\IGuardianService.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Interfaces\\Services\\IGuardianService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Interfaces\\Services\\IGuardianService.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Interfaces\\Services\\IGuardianService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Controllers\\UserController.cs",
+              "RelativeToolTip": "SchoolBE\\Controllers\\UserController.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAqwBkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Interfaces\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Interfaces\\Services\\IUserService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Interfaces\\Services\\IUserService.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Interfaces\\Services\\IUserService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Interfaces\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Interfaces\\Services\\IAuthService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\UserService.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Services\\UserService.cs",
+              "ViewState": "AQIAAEMAAAAAAAAAAAAwwEEAAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\RoleService.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Services\\RoleService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\RoleService.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Services\\RoleService.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAtwB8AAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\StudentService.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Services\\StudentService.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAAYwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TeacherService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\TeacherService.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Services\\TeacherService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Services\\TeacherService.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Services\\TeacherService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IGuardianRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Interfaces\\Repositories\\IGuardianRepository.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Application\\Interfaces\\Repositories\\IGuardianRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Application\\Interfaces\\Repositories\\IGuardianRepository.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Application\\Interfaces\\Repositories\\IGuardianRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Domain\\Entities\\UserRole.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Domain\\Entities\\UserRole.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Domain\\Entities\\UserRole.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Domain\\Entities\\UserRole.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Auditables.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Domain\\Entities\\Auditables.cs",
+              "RelativeDocumentMoniker": "SchoolBE\\Core\\Domain\\Entities\\Auditables.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\MahmudahsCode\\C-codes\\Desktop\\c#codes\\SchoolBE\\SchoolBE\\Core\\Domain\\Entities\\Auditables.cs",
+              "RelativeToolTip": "SchoolBE\\Core\\Domain\\Entities\\Auditables.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T10:59:56.226Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

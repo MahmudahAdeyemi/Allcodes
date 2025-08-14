@@ -1,0 +1,833 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Migrations\\20250724111606_migr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LoanManagementApi\\Migrations\\20250724111606_migr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Migrations\\20250724110812_migr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LoanManagementApi\\Migrations\\20250724110812_migr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\models\\entities\\repaymentschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\models\\entities\\repaymentschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\models\\entities\\repayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\models\\entities\\repayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\models\\entities\\loantype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\models\\entities\\loantype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\models\\entities\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\models\\entities\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\models\\entities\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\models\\entities\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\implementations\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\implementations\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\implementations\\services\\repaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\implementations\\services\\repaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\dtos\\generalloandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\dtos\\generalloandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\dtos\\repaymentscheduledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\dtos\\repaymentscheduledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\implementations\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\implementations\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\implementations\\services\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\implementations\\services\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\implementations\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\implementations\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\interfaces\\services\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\interfaces\\services\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\implementations\\repositories\\loanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\implementations\\repositories\\loanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\responsemodel\\generalloanresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\responsemodel\\generalloanresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\dtos\\loandetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\dtos\\loandetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\implementations\\services\\penaltyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\implementations\\services\\penaltyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\implementations\\repositories\\repaymentschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\implementations\\repositories\\repaymentschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\interfaces\\repositories\\irepaymentschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\interfaces\\repositories\\irepaymentschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\controllers\\loantypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\controllers\\loantypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\responsemodel\\applyloanresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\responsemodel\\applyloanresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\implementations\\services\\loantypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\implementations\\services\\loantypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\implementations\\services\\loanstatustrackingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\implementations\\services\\loanstatustrackingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\implementations\\repositories\\loantyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\implementations\\repositories\\loantyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\models\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\models\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\models\\enums\\loanstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\models\\enums\\loanstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\requestmodel\\loanrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\requestmodel\\loanrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\implementations\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\implementations\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\dtos\\loandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\dtos\\loandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\dtos\\loantypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\dtos\\loantypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\models\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\models\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\models\\enums\\repaymentscheduletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\models\\enums\\repaymentscheduletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\interfaces\\services\\irepaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\interfaces\\services\\irepaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\requestmodel\\registeruserrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\requestmodel\\registeruserrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\responsemodel\\getclientresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\responsemodel\\getclientresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\interfaces\\services\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\interfaces\\services\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\responsemodel\\clientresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\responsemodel\\clientresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Migrations\\20250722230441_migr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LoanManagementApi\\Migrations\\20250722230441_migr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Migrations\\20250722224812_migra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LoanManagementApi\\Migrations\\20250722224812_migra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|c:\\users\\hp\\source\\repos\\loanapi.git\\loanmanagementapi\\responsemodel\\loanstatusresponsemodel.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1AEA85AF-EFA9-40E6-9A70-1AFBED51E973}|LoanManagementApi\\LoanManagementApi.csproj|solutionrelative:loanmanagementapi\\responsemodel\\loanstatusresponsemodel.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20250724111606_migr.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Migrations\\20250724111606_migr.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Migrations\\20250724111606_migr.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Migrations\\20250724111606_migr.cs",
+              "RelativeToolTip": "LoanManagementApi\\Migrations\\20250724111606_migr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T11:16:06.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20250724110812_migr.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Migrations\\20250724110812_migr.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Migrations\\20250724110812_migr.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Migrations\\20250724110812_migr.cs",
+              "RelativeToolTip": "LoanManagementApi\\Migrations\\20250724110812_migr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T11:08:12.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoanType.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Entities\\LoanType.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Models\\Entities\\LoanType.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Entities\\LoanType.cs",
+              "RelativeToolTip": "LoanManagementApi\\Models\\Entities\\LoanType.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T11:06:03.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Entities\\Loan.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Models\\Entities\\Loan.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Entities\\Loan.cs",
+              "RelativeToolTip": "LoanManagementApi\\Models\\Entities\\Loan.cs",
+              "ViewState": "AgIAABIAAADgMigVJt46wBYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T11:03:48.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RepaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\RepaymentService.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Implementations\\Services\\RepaymentService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\RepaymentService.cs",
+              "RelativeToolTip": "LoanManagementApi\\Implementations\\Services\\RepaymentService.cs",
+              "ViewState": "AgIAAP0AAAAAAAAAAIAwwAUBAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T22:37:44.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoanController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Controllers\\LoanController.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Controllers\\LoanController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Controllers\\LoanController.cs",
+              "RelativeToolTip": "LoanManagementApi\\Controllers\\LoanController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T08:30:11.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoanService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\LoanService.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Implementations\\Services\\LoanService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\LoanService.cs",
+              "RelativeToolTip": "LoanManagementApi\\Implementations\\Services\\LoanService.cs",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAIwAoBAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T22:37:20.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RepaymentSchedule.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Entities\\RepaymentSchedule.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Models\\Entities\\RepaymentSchedule.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Entities\\RepaymentSchedule.cs",
+              "RelativeToolTip": "LoanManagementApi\\Models\\Entities\\RepaymentSchedule.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwBQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T11:58:28.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Implementations\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\UserService.cs",
+              "RelativeToolTip": "LoanManagementApi\\Implementations\\Services\\UserService.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAASwFMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T05:48:45.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Repayment.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Entities\\Repayment.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Models\\Entities\\Repayment.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Entities\\Repayment.cs",
+              "RelativeToolTip": "LoanManagementApi\\Models\\Entities\\Repayment.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowBYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T11:58:56.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Models\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Entities\\User.cs",
+              "RelativeToolTip": "LoanManagementApi\\Models\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T11:58:23.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RepaymentScheduleDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\DTOs\\RepaymentScheduleDTO.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\DTOs\\RepaymentScheduleDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\DTOs\\RepaymentScheduleDTO.cs",
+              "RelativeToolTip": "LoanManagementApi\\DTOs\\RepaymentScheduleDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:00:01.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Entities\\Client.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Models\\Entities\\Client.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Entities\\Client.cs",
+              "RelativeToolTip": "LoanManagementApi\\Models\\Entities\\Client.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T11:58:10.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GeneralLoanDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\DTOs\\GeneralLoanDTO.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\DTOs\\GeneralLoanDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\DTOs\\GeneralLoanDTO.cs",
+              "RelativeToolTip": "LoanManagementApi\\DTOs\\GeneralLoanDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T16:36:42.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClientService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\ClientService.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Implementations\\Services\\ClientService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\ClientService.cs",
+              "RelativeToolTip": "LoanManagementApi\\Implementations\\Services\\ClientService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwCAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T07:35:40.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Repositories\\ClientRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Implementations\\Repositories\\ClientRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Repositories\\ClientRepository.cs",
+              "RelativeToolTip": "LoanManagementApi\\Implementations\\Repositories\\ClientRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:00:38.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoanRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Repositories\\LoanRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Implementations\\Repositories\\LoanRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Repositories\\LoanRepository.cs",
+              "RelativeToolTip": "LoanManagementApi\\Implementations\\Repositories\\LoanRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAswBwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T23:47:23.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GeneralLoanResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\ResponseModel\\GeneralLoanResponseModel.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\ResponseModel\\GeneralLoanResponseModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\ResponseModel\\GeneralLoanResponseModel.cs",
+              "RelativeToolTip": "LoanManagementApi\\ResponseModel\\GeneralLoanResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T16:38:51.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ILoanService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Interfaces\\Services\\ILoanService.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Interfaces\\Services\\ILoanService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Interfaces\\Services\\ILoanService.cs",
+              "RelativeToolTip": "LoanManagementApi\\Interfaces\\Services\\ILoanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T16:03:47.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PenaltyService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\PenaltyService.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Implementations\\Services\\PenaltyService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\PenaltyService.cs",
+              "RelativeToolTip": "LoanManagementApi\\Implementations\\Services\\PenaltyService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T16:11:04.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RepaymentScheduleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Repositories\\RepaymentScheduleRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Implementations\\Repositories\\RepaymentScheduleRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Repositories\\RepaymentScheduleRepository.cs",
+              "RelativeToolTip": "LoanManagementApi\\Implementations\\Repositories\\RepaymentScheduleRepository.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAswD0AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T16:23:31.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IRepaymentScheduleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Interfaces\\Repositories\\IRepaymentScheduleRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Interfaces\\Repositories\\IRepaymentScheduleRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Interfaces\\Repositories\\IRepaymentScheduleRepository.cs",
+              "RelativeToolTip": "LoanManagementApi\\Interfaces\\Repositories\\IRepaymentScheduleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T16:24:04.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoanTypeController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Controllers\\LoanTypeController.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Controllers\\LoanTypeController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Controllers\\LoanTypeController.cs",
+              "RelativeToolTip": "LoanManagementApi\\Controllers\\LoanTypeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T08:36:30.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoanDetailDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\DTOs\\LoanDetailDTO.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\DTOs\\LoanDetailDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\DTOs\\LoanDetailDTO.cs",
+              "RelativeToolTip": "LoanManagementApi\\DTOs\\LoanDetailDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T07:57:36.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ApplyLoanResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\ResponseModel\\ApplyLoanResponseModel.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\ResponseModel\\ApplyLoanResponseModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\ResponseModel\\ApplyLoanResponseModel.cs",
+              "RelativeToolTip": "LoanManagementApi\\ResponseModel\\ApplyLoanResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T16:02:38.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LoanTypeService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\LoanTypeService.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Implementations\\Services\\LoanTypeService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\LoanTypeService.cs",
+              "RelativeToolTip": "LoanManagementApi\\Implementations\\Services\\LoanTypeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T05:24:57.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\appsettings.json",
+              "RelativeDocumentMoniker": "LoanManagementApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\appsettings.json",
+              "RelativeToolTip": "LoanManagementApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-22T22:46:24.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoanStatusTrackingService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\LoanStatusTrackingService.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Implementations\\Services\\LoanStatusTrackingService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Services\\LoanStatusTrackingService.cs",
+              "RelativeToolTip": "LoanManagementApi\\Implementations\\Services\\LoanStatusTrackingService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwBsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T05:24:45.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Controllers\\ClientController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "LoanManagementApi\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T08:41:30.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LoanTypeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Repositories\\LoanTypeRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Implementations\\Repositories\\LoanTypeRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Repositories\\LoanTypeRepository.cs",
+              "RelativeToolTip": "LoanManagementApi\\Implementations\\Repositories\\LoanTypeRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAEwBgAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:40:15.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LoanStatus.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Enums\\LoanStatus.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Models\\Enums\\LoanStatus.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Enums\\LoanStatus.cs",
+              "RelativeToolTip": "LoanManagementApi\\Models\\Enums\\LoanStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T09:35:02.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PaymentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Enums\\PaymentStatus.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Models\\Enums\\PaymentStatus.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Enums\\PaymentStatus.cs",
+              "RelativeToolTip": "LoanManagementApi\\Models\\Enums\\PaymentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T11:57:53.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Implementations\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Implementations\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "LoanManagementApi\\Implementations\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:25:07.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "LoanManagementApi\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:25:27.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "LoanRequestModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\RequestModel\\LoanRequestModel.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\RequestModel\\LoanRequestModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\RequestModel\\LoanRequestModel.cs",
+              "RelativeToolTip": "LoanManagementApi\\RequestModel\\LoanRequestModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T23:45:25.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LoanDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\DTOs\\LoanDTO.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\DTOs\\LoanDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\DTOs\\LoanDTO.cs",
+              "RelativeToolTip": "LoanManagementApi\\DTOs\\LoanDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T07:57:00.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LoanTypeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\DTOs\\LoanTypeDTO.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\DTOs\\LoanTypeDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\DTOs\\LoanTypeDTO.cs",
+              "RelativeToolTip": "LoanManagementApi\\DTOs\\LoanTypeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:00:08.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ClientDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\DTOs\\ClientDTO.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\DTOs\\ClientDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\DTOs\\ClientDTO.cs",
+              "RelativeToolTip": "LoanManagementApi\\DTOs\\ClientDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T07:32:41.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Models\\Enums\\UserRole.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Enums\\UserRole.cs",
+              "RelativeToolTip": "LoanManagementApi\\Models\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T11:58:02.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IRepaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Interfaces\\Services\\IRepaymentService.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Interfaces\\Services\\IRepaymentService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Interfaces\\Services\\IRepaymentService.cs",
+              "RelativeToolTip": "LoanManagementApi\\Interfaces\\Services\\IRepaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T22:37:55.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RepaymentScheduleType.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Enums\\RepaymentScheduleType.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Models\\Enums\\RepaymentScheduleType.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Models\\Enums\\RepaymentScheduleType.cs",
+              "RelativeToolTip": "LoanManagementApi\\Models\\Enums\\RepaymentScheduleType.cs",
+              "ViewState": "AgIAAAAAAABAAd+8HloBwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T23:16:01.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RegisterUserRequestModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\RequestModel\\RegisterUserRequestModel.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\RequestModel\\RegisterUserRequestModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\RequestModel\\RegisterUserRequestModel.cs",
+              "RelativeToolTip": "LoanManagementApi\\RequestModel\\RegisterUserRequestModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA5wBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T23:27:58.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "LoanStatusResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\ResponseModel\\LoanStatusResponseModel.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\ResponseModel\\LoanStatusResponseModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\ResponseModel\\LoanStatusResponseModel.cs",
+              "RelativeToolTip": "LoanManagementApi\\ResponseModel\\LoanStatusResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T09:42:14.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "GetClientResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\ResponseModel\\GetClientResponseModel.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\ResponseModel\\GetClientResponseModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\ResponseModel\\GetClientResponseModel.cs",
+              "RelativeToolTip": "LoanManagementApi\\ResponseModel\\GetClientResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T07:58:26.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Program.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Program.cs",
+              "RelativeToolTip": "LoanManagementApi\\Program.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAwGsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T05:32:45.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "LoanManagementApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T08:44:08.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IClientService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Interfaces\\Services\\IClientService.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Interfaces\\Services\\IClientService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Interfaces\\Services\\IClientService.cs",
+              "RelativeToolTip": "LoanManagementApi\\Interfaces\\Services\\IClientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T08:01:39.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ClientResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\ResponseModel\\ClientResponseModel.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\ResponseModel\\ClientResponseModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\ResponseModel\\ClientResponseModel.cs",
+              "RelativeToolTip": "LoanManagementApi\\ResponseModel\\ClientResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T07:33:42.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20250722230441_migr.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Migrations\\20250722230441_migr.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Migrations\\20250722230441_migr.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Migrations\\20250722230441_migr.cs",
+              "RelativeToolTip": "LoanManagementApi\\Migrations\\20250722230441_migr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T23:04:42.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20250722224812_migra.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Migrations\\20250722224812_migra.cs",
+              "RelativeDocumentMoniker": "LoanManagementApi\\Migrations\\20250722224812_migra.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LoanApi.git\\LoanManagementApi\\Migrations\\20250722224812_migra.cs",
+              "RelativeToolTip": "LoanManagementApi\\Migrations\\20250722224812_migra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T22:48:12.619Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

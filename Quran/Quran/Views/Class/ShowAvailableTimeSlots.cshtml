@@ -1,0 +1,39 @@
+﻿@using Quran.ResponseModel;
+@model AvailableSlotResponseModel;
+@{
+    ViewData["Title"] = "Available Time Slots";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4 text-center text-primary">Available Time Slots on @ViewBag.Date.ToString("D")</h2>
+
+    @if (!Model.Data.Any())
+    {
+        <div class="alert alert-warning text-center">
+            No available time slots for this date. Please try another date.
+        </div>
+        <a class="btn btn-outline-secondary" asp-action="PickDate" asp-route-instructorId="@ViewBag.InstructorId">← Pick Another Date</a>
+    }
+    else
+    {
+        <form method="post" asp-action="Book" class="card shadow-lg p-4">
+            <input type="hidden" name="instructorId" value="@ViewBag.InstructorId" />
+            <input type="hidden" name="date" value="@ViewBag.Date" />
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Select a Time Slot</label>
+                <select name="SelectedStart" class="form-select form-select-lg mb-3">
+                    @foreach (var slot in Model.Data)
+                    {
+                        <option value="@slot.Start.ToString("o")">
+                            @slot.Start.ToString("t") - @slot.End.ToString("t")
+                        </option>
+                    }
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-success btn-lg w-100">Book This Time</button>
+        </form>
+    }
+</div>

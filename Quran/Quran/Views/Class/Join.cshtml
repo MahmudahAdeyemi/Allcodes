@@ -1,0 +1,59 @@
+﻿@model Quran.ResponseModel.JoinClassResponseModel
+
+@{
+    ViewData["Title"] = "Join Live Class";
+    var endTimeJs = Model.EndTime.ToString("yyyy-MM-ddTHH:mm:ss");
+}
+
+<div class="container text-center mt-5">
+    @if(Model.StartTime < DateTime.Now)
+    {
+        <h2 class="mb-3 text-primary">📡 Live Class in Progress</h2>
+    }
+    else
+    {
+        <h2 class="mb-3 text-primary">Class has not started.</h2>
+    }
+
+    <div class="alert alert-info shadow-sm">
+        ⏱ This class will end at <strong>@Model.EndTime.ToString("hh:mm tt")</strong>
+    </div>
+
+    <div class="my-4">
+        <h4 class="text-muted">⏳ Time Left:</h4>
+        <h2 id="countdown" class="text-danger fw-bold">Loading...</h2>
+    </div>
+
+    <div class="mb-3">
+        <a href="@Model.MeetingLink" class="btn btn-success btn-lg" target="_blank">
+            🚀 Join Class Now
+        </a>
+    </div>
+
+    <p class="text-warning mt-4 fw-semibold">
+        ⚠️ Once this class ends, there's no make-up session. Please join on time.
+    </p>
+</div>
+
+@section Scripts {
+    <script>
+        const countdownEl = document.getElementById("countdown");
+        const endTime = new Date("@endTimeJs").getTime();
+
+        const timer = setInterval(() => {
+            const now = new Date().getTime();
+            const distance = endTime - now;
+
+            if (distance <= 0) {
+                clearInterval(timer);
+                countdownEl.innerHTML = "⛔ Class has ended";
+                alert("The 30-minute class has ended.");
+                window.location.href = "/ReadingPlan/Dashboard"; 
+            } else {
+                const mins = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const secs = Math.floor((distance % (1000 * 60)) / 1000);
+                countdownEl.innerHTML = `${mins}m ${secs}s`;
+            }
+        }, 1000);
+    </script>
+}

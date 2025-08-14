@@ -1,0 +1,167 @@
+﻿@using Microsoft.AspNetCore.Mvc.Rendering
+@using Quran.ResponseModel
+@model VerseResposeModel
+
+<div class="quran-container">
+    <div class="header mb-5 text-center">
+        <h1 class="display-4 fw-bold text-primary">📖 Qur'an Verses</h1>
+        <p class="text-muted fs-5">Chapter @Model.ChapterNo – Page @Model.CurrentPage</p>
+    </div>
+
+    <!-- Audio Player and Reciter -->
+    <div class="audio-section mb-5">
+        <label for="reciterId" class="form-label fw-semibold">🎙️ Select Reciter:</label>
+        <select id="reciterId" name="reciterId" class="form-select border-info shadow-sm" asp-items="Model.Reciters">
+            <option value="">-- Choose --</option>
+        </select>
+
+        <div class="audio-controls mt-3" style="display: none;">
+            <audio id="chapterAudio" preload="auto" controls class="w-100 border border-secondary rounded shadow"></audio>
+        </div>
+    </div>
+
+    <!-- Search Bar -->
+    <form method="get" asp-action="SearchChapter" asp-controller="Reading" class="d-flex justify-content-center mb-5">
+        <input type="hidden" name="Id" value="@Model.ChapterNo" />
+        <div class="input-group w-75 shadow-sm">
+            <span class="input-group-text bg-info text-white"><i class="bi bi-search"></i></span>
+            <input type="text" name="query" value="@Model.SearchQuery" class="form-control" placeholder="Search verses..." />
+            <select name="searchAll" class="form-select">
+                <option value="false">This Chapter</option>
+                <option value="true" selected="@(Model.SearchAllChapters ? "selected" : null)">All Chapters</option>
+            </select>
+            <button type="submit" class="btn btn-info text-white">Search</button>
+        </div>
+    </form>
+
+    <!-- Verse List -->
+    @if (Model.Data.Count == 0)
+    {
+        <div class="text-center">
+            <h4 class="text-danger">No search result found</h4>
+            <a asp-controller="Reading" asp-action="Verses" asp-route-Id="@Model.ChapterNo" class="btn btn-outline-secondary mt-3">🔙 Back</a>
+        </div>
+    }
+    else
+    {
+        <div id="versesContainer" class="verses-list" data-chapter-id="@Model.ChapterNo">
+            @foreach (var verse in Model.Data)
+            {
+                var collapseId = $"tafsir-{verse.Id}";
+                var btnId = $"btn-tafsir-{verse.Id}";
+                <div class="verse-card card shadow-sm mb-4 p-3 border-primary">
+                    <div class="verse-text fs-5 text-dark">@verse.Verse</div>
+                    <div class="verse-meaning text-muted fst-italic">@verse.Meaning</div>
+                    <button class="btn btn-outline-info btn-sm"
+                    type="button"
+                    id="@btnId"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#@collapseId"
+                    aria-expanded="false"
+                    aria-controls="@collapseId"
+                    onclick="toggleTafsirButtonText('@btnId')">
+                    📖 Tafsir
+                    </button>
+
+                    <div class="collapse mt-3" id="@collapseId">
+                        <strong>Tafsir:</strong>
+                        <div class="tafsir-content">
+                            @Html.Raw(verse.Tafsir)
+                        </div>
+                    </div>
+
+                    <div class="bookmark-form mt-2">
+                        @{
+                            var isBookmarked = Model.BookmarkedVerseKeys.Contains(verse.VerseKey);
+                            if (isBookmarked)
+                            {
+                                <form asp-controller="Bookmark" asp-action="RemoveBookmark" method="post">
+                                    <input type="hidden" name="VerseId" value="@verse.VerseId" />
+                                    <input type="hidden" name="Id" value="@Model.ChapterNo" />
+                                    <input type="hidden" name="Versekey" value="@verse.VerseKey" />
+                                    <input type="hidden" name="page" value="@Model.CurrentPage" />
+                                    <button type="submit" class="btn btn-outline-warning btn-sm">★ Remove Bookmark</button>
+                                </form>
+                            }
+                            else
+                            {
+                                <form asp-controller="Bookmark" asp-action="AddBookmark" method="post">
+                                    <input type="hidden" name="Versekey" value="@verse.VerseKey" />
+                                    <input type="hidden" name="Verse" value="@verse.Verse" />
+                                    <input type="hidden" name="Meaning" value="@verse.Meaning" />
+                                    <input type="hidden" name="Id" value="@Model.ChapterNo" />
+                                    <input type="hidden" name="page" value="@Model.CurrentPage" />
+                                    <button type="submit" class="btn btn-outline-success btn-sm">☆ Add Bookmark</button>
+                                </form>
+                            }
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+
+        <div class="text-center mt-4">
+            <a asp-controller="Reading" asp-action="Chapters" class="btn btn-outline-dark">← Back to Chapters</a>
+        </div>
+    }
+
+    <!-- Pagination -->
+    <nav class="pagination-wrapper mt-4">
+        <ul class="pagination justify-content-center">
+            @for (int i = 1; i <= Model.TotalPages; i++)
+            {
+                <li class="page-item @(i == Model.CurrentPage ? "active" : "")">
+                    <a class="page-link text-dark bg-light border-info"
+                       asp-action="Verses"
+                       asp-route-Id="@Model.ChapterNo"
+                       asp-route-page="@i"
+                       asp-route-reciterId="@Model.SelectedReciterId">
+                       @i
+                    </a>
+                </li>
+            }
+        </ul>
+    </nav>
+
+    <!-- CTA -->
+    <div class="text-center mt-5">
+        <a class="btn btn-lg btn-success px-4" asp-action="Create" asp-controller="ReadingPlan">
+            📅 Start a Personalized Reading Plan
+        </a>
+    </div>
+
+    <script>
+        const reciterSelect = document.getElementById('reciterId');
+        const audio = document.getElementById('chapterAudio');
+        const controls = document.querySelector('.audio-controls');
+
+        reciterSelect.addEventListener('change', function () {
+            const reciterId = this.value;
+            const chapterId = @Model.ChapterNo;
+
+            if (!reciterId) return;
+
+            fetch(`/Reading/GetChapterAudio?chapterId=${chapterId}&reciterId=${reciterId}`)
+                .then(res => res.json())
+                .then(data => {
+                    if (data && data.audioUrl) {
+                        audio.src = data.audioUrl;
+                        audio.load();
+                        controls.style.display = 'block';
+                        audio.play();
+                    }
+                });
+        });
+    </script>
+</div>
+<style>
+    .tafsir-content p {
+    margin-bottom: 0.5rem;
+}
+
+.tafsir-content h2 {
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    color: #0d6efd;
+}
+</style>

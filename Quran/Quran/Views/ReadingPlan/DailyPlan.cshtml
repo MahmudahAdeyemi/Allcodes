@@ -1,0 +1,108 @@
+﻿@using Quran.ResponseModel
+@model DailyReadingResponseModel;
+
+@{
+    ViewData["Title"] = "Today's Reading";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+<div class="container mt-5">
+    <div class="text-center mb-4">
+        <h2 class="fw-bold">📖 Today's Reading</h2>
+        <p class="text-muted">Plan: <strong>@Model.PlanTitle</strong></p>
+        <p class="text-muted">Date: <strong>@DateTime.Now.ToLongDateString()</strong></p>
+    </div>
+
+    @if (Model.Data != null && Model.Data.Any())
+    {
+        <div class="card shadow p-4 mb-4">
+            @{
+                var grouped = Model.Data.GroupBy(v => v.ChapterName);
+            }
+            
+            @foreach (var chapter in grouped)
+            {
+                <div class="mb-4">
+                    <h4 class="text-success fw-bold">
+                        📘 Surah @chapter.Key
+                    </h4>
+                    @foreach (var verse in chapter)
+                    {
+                        
+                        <div class="mb-3 ms-3">
+                            <h6 class="text-primary">Ayah @verse.VerseNo</h6>
+                            <p class="fs-5">@verse.Verse</p>
+                            <p class="fs-5">@verse.Meaning</p>
+                            <hr />
+                        </div>
+                    }
+                </div>
+                <a class="btn btn-sm btn-outline-primary mt-1"
+                   asp-action="Verses"
+                   asp-controller="Reading"
+                   asp-route-id="@chapter.First().ChapterId">
+                   🔎 View Full Chapter
+                </a>
+            }
+
+           
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center mt-3">
+            @if (Model.CurrentPage == Model.TotalPages)
+            {
+                <form method="post" asp-action="MarkAsRead" asp-controller="ReadingPlan">
+                    <input type="hidden" name="id" value="@Model.Plan.Id" />
+                    <input type="hidden" name="planId" value="@Model.PlanId" />
+                    <input type="hidden" name="date" value="@DateTime.Today.ToString("yyyy-MM-dd")" />
+                    <button class="btn btn-success rounded-pill">
+                        ✅ Mark as Completed
+                    </button>
+                </form>
+            }
+
+
+            <div>
+                @if (Model.TotalPages > 1)
+                {
+                    <nav>
+                        <ul class="pagination mb-0">
+                            @for (int i = 1; i <= Model.TotalPages; i++)
+                            {
+                                <li class="page-item @(Model.CurrentPage == i ? "active" : "")">
+                                    <a class="page-link" href="@Url.Action("DailyPlan", "ReadingPlan", new { id = Model.PlanId, page = i })">@i</a>
+                                </li>
+                            }
+                        </ul>
+                    </nav>
+                }
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning text-center">
+            No verses assigned for today in this plan.
+        </div>
+    }
+    
+    <div class="text-center mt-4">
+        <a href="@Url.Action("Dashboard", "ReadingPlan")" class="btn btn-outline-secondary">
+            ⬅ Back to Dashboard
+        </a>
+    </div>
+</div>
+<a class="btn btn-warning btn-sm float-end mb-3" asp-action="MissedPlans">
+    📅 View Missed Plans
+</a>
+
+<style>
+    .verse-block {
+        border-left: 4px solid #198754;
+        padding-left: 1rem;
+        margin-bottom: 2rem;
+        background-color: #f8f9fa;
+        border-radius: 8px;
+    }
+</style>

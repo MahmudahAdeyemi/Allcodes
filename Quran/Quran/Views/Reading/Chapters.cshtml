@@ -1,0 +1,173 @@
+﻿@using Quran.ResponseModel;
+@model ViewAllChaptersResponseModel;
+
+<style>
+    h2 {
+        text-align: center;
+        color: #2c3e50;
+        margin-top: 20px;
+    }
+
+    table {
+        width: 80%;
+        margin: 20px auto;
+        border-collapse: collapse;
+        font-family: Arial, sans-serif;
+    }
+
+    thead {
+        background-color: #3498db;
+        color: white;
+    }
+
+    th, td {
+        padding: 12px 15px;
+        border: 1px solid #ccc;
+        text-align: left;
+    }
+
+    tr:hover {
+        background-color: #f2f2f2;
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+</style>
+
+<h4 class="text-center mb-4">Chapters Of The Quran</h4>
+
+<table>
+    <thead>
+        <tr>
+            <th>S/N</th>
+            <th>Revelation Place</th>
+            <th>Revelation Order</th>
+            <th>Has Bismillah</th>
+            <th>English Name</th>
+            <th>Arabic Name</th>
+            <th>No Of Verses</th>
+            <th>Meaning</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (int i = 0; i < Model.Data.Count; i++)
+        {
+            var chapter = Model.Data[i];
+            <tr>
+                <td>@chapter.Id</td>
+                <td>@chapter.RevelationPlace</td>
+                <td>@chapter.RevelationOrder</td>
+                <td>@(chapter.HasBismillah ? "Yes" : "No")</td>
+                <td>
+                    <a asp-controller="Reading" asp-action="Verses" asp-route-id="@chapter.Id" class="btn btn-sm btn-primary">
+                        @chapter.SimpleName
+                    </a>
+                </td>
+                <td>@chapter.ArabicName</td>
+                <td>@chapter.VerseCount</td>
+                <td>@chapter.Meaning</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div class="pagination-container">
+    <ul class="pagination">
+        @if (Model.CurrentPage > 1)
+        {
+            <li class="page-item">
+                <a class="page-link" asp-action="Chapters"
+                   asp-route-page="@(Model.CurrentPage - 1)">
+                    Previous
+                </a>
+            </li>
+        }
+        else
+        {
+            <li class="page-item disabled">
+                <span class="page-link">Previous</span>
+            </li>
+        }
+
+        @for (int i = 1; i <= Model.TotalPages; i++)
+        {
+            if (i == Model.CurrentPage)
+            {
+                <li class="page-item active">
+                    <span class="page-link">@i</span>
+                </li>
+            }
+            else
+            {
+                <li class="page-item">
+                    <a asp-controller="Reading"
+                       asp-action="Chapters"
+                       asp-route-page="@i">@i</a>
+                </li>
+            }
+        }
+
+        @if (Model.CurrentPage < Model.TotalPages)
+        {
+            <li class="page-item">
+                <a class="page-link" asp-action="Chapters"
+                   asp-route-page="@(Model.CurrentPage + 1)">
+                    Next
+                </a>
+            </li>
+        }
+        else
+        {
+            <li class="page-item disabled">
+                <span class="page-link">Next</span>
+            </li>
+        }
+    </ul>
+</div>
+
+
+<div class="text-center">
+    <a asp-controller="Reading" asp-action="Chapters" class="text-decoration-none mt-3">Back</a>
+</div>
+<style>
+    .pagination-container {
+        text-align: center;
+    }
+
+    .pagination {
+        display: inline-flex;
+        list-style: none;
+        padding: 0;
+    }
+
+    .page-item {
+        margin: 0 3px;
+    }
+
+    .page-link {
+        padding: 6px 12px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        text-decoration: none;
+        color: #007bff;
+        background-color: #f8f9fa;
+    }
+
+    .page-item.active .page-link {
+        font-weight: bold;
+        background-color: #007bff;
+        color: white;
+        border-color: #007bff;
+    }
+
+    .page-item.disabled .page-link {
+        color: #999;
+        background-color: #e9ecef;
+        pointer-events: none;
+    }
+
+    .page-link:hover {
+        background-color: #e2e6ea;
+    }
+</style>

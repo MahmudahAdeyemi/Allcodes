@@ -1,0 +1,20 @@
+﻿@{
+    ViewData["Title"] = "Choose Date";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center text-primary mb-4">📅 Select a Date</h2>
+
+    <form method="post" asp-action="ShowAvailableTimeSlots" class="card p-4 shadow-lg">
+        <input type="hidden" name="instructorId" value="@ViewBag.InstructorId" />
+
+        <div class="mb-3">
+            <label class="form-label fw-bold">Pick a Date:</label>
+            <input type="date" name="date" class="form-control" required min="@DateTime.Now.ToString("yyyy-MM-dd")" />
+
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">See Available Time Slots</button>
+    </form>
+</div>

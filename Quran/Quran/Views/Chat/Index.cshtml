@@ -1,0 +1,107 @@
+﻿@using Quran.ResponseModel
+@model ChatResponseModel;
+@{
+    ViewData["Title"] = "Ask AI";
+}
+
+<div class="chat-box shadow rounded p-4">
+    <h2 class="mb-4">📚 Ask Your AI Assistant</h2>
+
+    <div class="chat-history mb-4">
+        @if (Model.Data == null || !Model.Data.Any())
+        {
+            <div class="alert alert-info text-center">
+                👋 Welcome! You haven’t asked anything yet.<br />
+                Start by typing your first question below.
+            </div>
+        }
+        else
+        {
+            @foreach (var msg in Model.Data)
+            {
+                <div class="chat-message @msg.Role">
+                    <strong>@(msg.Role == "user" ? "You" : "AI"):</strong>
+                    <p> @Html.Raw(msg.Content)</p>
+                </div>
+            }
+        }
+    </div>
+    <form method="post">
+        <div class="mb-3">
+            <textarea name="Question" class="form-control" rows="4" placeholder="Ask something..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Ask</button>
+    </form>
+</div>
+
+<div class="d-flex justify-content-start mb-3">
+    <a href="@Url.Action("Dashboard", "ReadingPlan")" class="btn btn-outline-primary">
+        ⬅ Back to Dashboard
+    </a>
+</div>
+<style>
+    .chat-box {
+        max-width: 800px;
+        margin: auto;
+        background: #ffffff;
+        border-radius: 10px;
+        padding: 25px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .chat-history {
+        max-height: 400px;
+        overflow-y: auto;
+        padding: 10px;
+        margin-bottom: 20px;
+        background-color: #f0f2f5;
+        border-radius: 10px;
+    }
+
+    .chat-message {
+        margin-bottom: 15px;
+        max-width: 75%;
+        padding: 12px 15px;
+        border-radius: 15px;
+        font-size: 15px;
+        line-height: 1.5;
+        word-wrap: break-word;
+    }
+
+    .chat-message.user {
+        background-color: #d1e7dd;
+        color: #0f5132;
+        margin-left: auto;
+        text-align: right;
+        border-top-right-radius: 0;
+    }
+
+    .chat-message.assistant {
+        background-color: #e2e3e5;
+        color: #41464b;
+        margin-right: auto;
+        text-align: left;
+        border-top-left-radius: 0;
+    }
+
+    textarea.form-control {
+        resize: none;
+        font-size: 16px;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    table, th, td {
+        border: 1px solid #dee2e6;
+        border-collapse: collapse;
+        padding: 0.75rem;
+        text-align: left;
+    }
+
+    th {
+        background-color: #f8f9fa;
+        font-weight: bold;
+    }
+</style>

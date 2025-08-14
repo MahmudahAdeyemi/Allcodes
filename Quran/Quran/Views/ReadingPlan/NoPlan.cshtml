@@ -1,0 +1,13 @@
+﻿@{
+    ViewData["Title"] = "No Plan Found";
+}
+
+<div class="text-center mt-5">
+    <i class="bi bi-exclamation-circle text-danger" style="font-size: 3rem;"></i>
+    <h2 class="mt-3 text-danger">No Plan Found</h2>
+    <p class="text-muted">We couldn’t find the reading plan you’re looking for. It may have been deleted or doesn't exist.</p>
+
+    <a href="@Url.Action("Dashboard", "ReadingPlan")" class="btn btn-outline-primary mt-4">
+        ⬅ Back to Dashboard
+    </a>
+</div>

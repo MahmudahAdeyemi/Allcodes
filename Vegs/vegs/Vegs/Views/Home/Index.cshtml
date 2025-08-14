@@ -1,0 +1,284 @@
+﻿
+@using Vegs.DTO
+@model IEnumerable<BlogResponse>
+
+@{
+    string categoryName = ViewData["CategoryName"]?.ToString() ?? "Default Category";
+}
+
+<style>
+    /* Product Header Styles */
+    .product-header {
+        background-color: #f8f9fa; /* Light background color */
+        padding: 40px 20px;
+        margin-bottom: 30px; /* Space between header and products */
+        border-radius: 8px; /* Rounded corners */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    }
+
+        .product-header .header__text {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .product-header h2 {
+            font-size: 32px;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .product-header p {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .product-header .header__categories {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+            .product-header .header__categories li {
+                margin: 0;
+            }
+
+            .product-header .header__categories a {
+                display: inline-block;
+                padding: 10px 20px;
+                font-size: 14px;
+                color: #555;
+                text-decoration: none;
+                border: 2px solid transparent;
+                border-radius: 20px;
+                transition: all 0.3s ease;
+            }
+
+                .product-header .header__categories a.active,
+                .product-header .header__categories a:hover {
+                    color: #fff;
+                    background-color: #007bff; /* Primary color for hover/active state */
+                    border-color: #007bff;
+                }
+
+    /* General Product Section Alignment */
+    .category-header {
+        font-size: 28px;
+        color: #444;
+        font-weight: 600;
+        margin-bottom: 20px;
+        text-transform: capitalize;
+    }
+
+    /* Product Card Styles */
+    .product__item {
+        background-color: #fff;
+        padding: 20px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .product__item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .product__item .product-image {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+
+        .product__item h3 {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .product__item p {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+
+</style>
+
+<!-- Product Section Begin -->
+<section class="product spad">
+    <div class="container">
+
+        <!-- Product Header Section -->
+        <section class="product-header">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="header__text">
+                        <h2>Explore Our Exclusive Collections</h2>
+                        <p>Shop the latest trends in fashion with our New Arrivals, Best Sellers, and Hot Sales.</p>
+                        <ul class="header__categories">
+                            <li><a href="@Url.Action("GetProductByCategory", "Admin", new { categoryName = "New-Arrivals" })" class="active">New Arrivals</a></li>
+                            <li><a href="@Url.Action("GetProductByCategory", "Admin", new { categoryName = "Best-Sellers" })" class="active">Best Sellers</a></li>
+                            <li><a href="@Url.Action("GetProductByCategory", "Admin", new { categoryName = "Hot-Sales" })" class="active">Hot Sales</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Product Header Section End -->
+       
+
+       
+        
+    </div>
+</section>
+<!-- Product Section End -->
+<!-- Categories Section Begin -->
+<section class="categories spad">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-3">
+                <div class="categories__text">
+                    <h2>Brightening  <br /> <span>Gift Set Collection</span> <br /> Accessories</h2>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="categories__hot__deal">
+                    <img src="~/umk/Brightening.webp" alt="">
+                    <div class="hot__deal__sticker">
+                        <span>Sale Of</span>
+                        <h5>$29.99</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 offset-lg-1">
+                <div class="categories__deal__countdown">
+                    <span>Deal Of The Week</span>
+                    <h2>Multi-pocket Chest Bag Black</h2>
+                    <div class="categories__deal__countdown__timer" id="countdown">
+                        <div class="cd-item">
+                            <span>3</span>
+                            <p>Days</p>
+                        </div>
+                        <div class="cd-item">
+                            <span>1</span>
+                            <p>Hours</p>
+                        </div>
+                        <div class="cd-item">
+                            <span>50</span>
+                            <p>Minutes</p>
+                        </div>
+                        <div class="cd-item">
+                            <span>18</span>
+                            <p>Seconds</p>
+                        </div>
+                    </div>
+                    <a href="#" class="primary-btn">Shop now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Categories Section End -->
+<!-- Instagram Section Begin -->
+<section class="instagram spad">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="instagram__pic">
+                    <div class="instagram__pic__item set-bg" data-setbg="@Url.Content("~/umk/spa2.jpg")"></div>
+                    <div class="instagram__pic__item set-bg" data-setbg="@Url.Content("~/umk/slide.jpg")"></div>
+                    <div class="instagram__pic__item set-bg" data-setbg="@Url.Content("~/umk/moisturizers to.jpg")"></div>
+                    <div class="instagram__pic__item set-bg" data-setbg="@Url.Content("~/umk/slid4.jpg")"></div>
+                    <div class="instagram__pic__item set-bg" data-setbg="@Url.Content("~/umk/Eye serum to.webp")"></div>
+                    <div class="instagram__pic__item set-bg" data-setbg="@Url.Content("~/umk/loh.webp")"></div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="instagram__text">
+                    <h2>Instagram</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua.
+                    </p>
+                    <h3>#Male_Fashion</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Instagram Section End -->
+
+<!-- Footer Section Begin -->
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-3 col-md-6 col-sm-6">
+                <div class="footer__about">
+                    <div class="footer__logo">
+                        <a href="#"><img src="~/Template/img/footer-logo.png" alt=""></a>
+                    </div>
+                    <p>The customer is at the heart of our unique business model, which includes design.</p>
+                    <a href="#"><img src="~/Template/img/payment.png" alt=""></a>
+                </div>
+            </div>
+            <div class="col-lg-2 offset-lg-1 col-md-3 col-sm-6">
+                <div class="footer__widget">
+                    <h6>Shopping</h6>
+                    <ul>
+                        <li><a href="#">Clothing Store</a></li>
+                        <li><a href="#">Trending Shoes</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Sale</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-3 col-sm-6">
+                <div class="footer__widget">
+                    <h6>Shopping</h6>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <l><a href="#">Payment Methods</a></l?"i>
+                        <li><a href="#">Delivary</a></li>
+                        <li><a href="#">Return & Exchanges</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-3 offset-lg-1 col-md-6 col-sm-6">
+                <div class="footer__widget">
+                    <h6>NewLetter</h6>
+                    <div class="footer__newslatter">
+                        <p>Be the first to know about new arrivals, look books, sales & promos!</p>
+                        <form action="#">
+                            <input type="text" placeholder="Your email">
+                            <button type="submit"><span class="icon_mail_alt"></span></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <div class="footer__copyright__text">
+                    <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                    <p>
+                        Copyright ©
+                        <script>
+                            document.write(new Date().getFullYear());
+                        </script>2020
+                        All rights reserved | This template is made with <i class="fa fa-heart-o"
+                                                                            aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+                    </p>
+                    <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Footer Section End -->
